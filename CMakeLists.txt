@@ -36,3 +36,7 @@ endif()
 if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/lab4/CMakeLists.txt")
     add_subdirectory(lab4)
 endif()
+
+if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/lab5/CMakeLists.txt")
+    add_subdirectory(lab5)
+endif()
