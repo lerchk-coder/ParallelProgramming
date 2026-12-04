@@ -24,6 +24,7 @@ endif()
 
 find_package(OpenMP REQUIRED)
 find_package(CUDAToolkit REQUIRED)
+find_package(MPI REQUIRED)
 
 if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/lab1/CMakeLists.txt")
     add_subdirectory(lab1)
@@ -31,6 +32,10 @@ endif()
 
 if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/lab2/CMakeLists.txt")
     add_subdirectory(lab2)
+endif()
+
+if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/lab3/CMakeLists.txt")
+    add_subdirectory(lab3)
 endif()
 
 if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/lab4/CMakeLists.txt")
